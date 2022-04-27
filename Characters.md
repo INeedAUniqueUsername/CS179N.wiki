@@ -1,6 +1,6 @@
 # Starman
 ![Starman](https://github.com/INeedAUniqueUsername/CS179N/blob/main/Sprites/StarmanFull.png)
-- Primary attack: "Star Laser"
+- Primary attack: "Laser Hands"
 - Secondary attack: "Shooting Star"
 # Asteria
 ![Asteria](https://github.com/INeedAUniqueUsername/CS179N/blob/main/Sprites/AsteriaFull.png)
