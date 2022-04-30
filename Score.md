@@ -1,4 +1,4 @@
-# Quick Kill Bonus
+# Early Strike Bonus
 If the player destroys the enemy no more than 10 seconds after its spawn, the player gets double the points
 
 # Boss Kill Bonus
